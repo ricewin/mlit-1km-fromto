@@ -16,7 +16,7 @@ folium = "^0.20.0"
 maplibre = "^0.3.6"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.4.1"
+pytest = ">=8.4.1,<10.0.0"
 pytest-cov = "^6.0.0"
 
 [build-system]
